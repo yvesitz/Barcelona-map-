@@ -1,0 +1,702 @@
+[
+ {
+  "id": 1,
+  "era": "antike",
+  "title": "Barcino wird gegründet",
+  "place": "Plaça del Rei, MUHBA",
+  "area": "Barri Gòtic",
+  "lat": 41.38413,
+  "lon": 2.17724,
+  "text": "Um 15 bis 10 v. Chr. gründeten die Römer die Kolonie Barcino auf dem kleinen Hügel Mons Taber, nahe am Meer. Unter der Plaça del Rei und dem Stadtgeschichtsmuseum liegen begehbare Reste: Wäschereien, Färbereien, Weinkeller und Straßen. Sie zeigen den Alltag einer kleinen Provinzstadt im Römischen Reich."
+ },
+ {
+  "id": 2,
+  "era": "antike",
+  "title": "Tempel des Augustus",
+  "place": "Carrer del Paradís 10",
+  "area": "Barri Gòtic",
+  "lat": 41.38326,
+  "lon": 2.17748,
+  "text": "Vier korinthische Säulen stehen versteckt in einem Innenhof des Gotischen Viertels. Sie gehören zum Tempel des Augustus, der im 1. Jahrhundert v. Chr. auf dem Mons Taber stand, dem höchsten Punkt des römischen Barcino. Das Forum der Kolonie lag darunter, dort, wo heute die Plaça Sant Jaume liegt."
+ },
+ {
+  "id": 3,
+  "era": "antike",
+  "title": "Spätrömische Stadtmauer",
+  "place": "Plaça Nova",
+  "area": "Barri Gòtic",
+  "lat": 41.38437,
+  "lon": 2.17578,
+  "text": "An der Plaça Nova flankieren zwei Rundtürme den einstigen Haupteingang Barcinos. Die Mauer entstand in der Spätantike und prägte den Grundriss der Altstadt bis ins Mittelalter. Teile stecken noch heute in Häusern des Gotischen Viertels, dazu kommen Reste eines römischen Aquädukts. Hier liest man Stadtgeschichte im Stein."
+ },
+ {
+  "id": 4,
+  "era": "antike",
+  "title": "Westgoten und Mauren",
+  "place": "Basilika Sants Just i Pastor",
+  "area": "Barri Gòtic",
+  "lat": 41.38273,
+  "lon": 2.17778,
+  "text": "Nach dem Ende Roms regierten Westgoten, ab 718 Mauren. Aus dieser Zeit ist kaum etwas sichtbar. Die gotische Basilika Sants Just i Pastor steht an einem Ort, an dem schon sehr früh eine Kirche gestanden haben soll, und erinnert an das frühe Christentum der Stadt. Barcelona blieb damals eine eher kleine Randstadt."
+ },
+ {
+  "id": 5,
+  "era": "antike",
+  "title": "Die Franken erobern die Stadt (801)",
+  "place": "Portal del Bisbe",
+  "area": "Barri Gòtic",
+  "lat": 41.3841,
+  "lon": 2.1761,
+  "text": "801 eroberte Ludwig der Fromme, Sohn Karls des Großen, die Stadt von den Mauren. Barcelona wurde Hauptort der Spanischen Mark, einer fränkischen Grenzprovinz. Das Portal del Bisbe, ein altes Stadttor mit römischen Fundamenten, steht für die befestigte Stadt, die damals den Besitzer wechselte."
+ },
+ {
+  "id": 6,
+  "era": "antike",
+  "title": "Wilfried der Haarige",
+  "place": "Sant Pau del Camp",
+  "area": "El Raval",
+  "lat": 41.37478,
+  "lon": 2.16883,
+  "text": "Graf Wilfried der Haarige (Guifré el Pilós) gilt im 9. Jahrhundert als Begründer der katalanischen Grafendynastie und Urvater der Landesgeschichte. Sant Pau del Camp, eines der ältesten romanischen Gotteshäuser der Stadt, wird der Überlieferung nach mit seiner Familie verbunden. Der kleine Kreuzgang liegt überraschend ruhig im Raval."
+ },
+ {
+  "id": 7,
+  "era": "antike",
+  "title": "Almansor plündert Barcelona (985)",
+  "place": "Sant Pau del Camp",
+  "area": "El Raval",
+  "lat": 41.37478,
+  "lon": 2.16883,
+  "text": "985 plünderte der Heerführer Almansor Barcelona und zerstörte große Teile der Stadt. Auch Sant Pau del Camp außerhalb der Mauern wurde damals beschädigt und später wieder aufgebaut. Das Ereignis lockerte die Bindung an das fränkische Reich und ebnete den Weg zu einem faktisch selbstständigen Grafentum."
+ },
+ {
+  "id": 8,
+  "era": "antike",
+  "title": "Die Usatges, Recht des 11. Jahrhunderts",
+  "place": "Palau Reial Major",
+  "area": "Barri Gòtic",
+  "lat": 41.38395,
+  "lon": 2.17745,
+  "text": "Im 11. Jahrhundert wurden die Usatges de Barcelona verfasst, eine Sammlung von Gesetzen und Bräuchen unter Graf Ramon Berenguer I. Sie gehören zu den frühesten Rechtswerken Europas. Der Palau Reial Major an der Plaça del Rei war Sitz der Grafen; von hier aus wurde regiert und Recht gesprochen."
+ },
+ {
+  "id": 9,
+  "era": "mittelalter",
+  "title": "1137: Vereinigung mit Aragón",
+  "place": "Arxiu de la Corona d'Aragó",
+  "area": "Barri Gòtic",
+  "lat": 41.38461,
+  "lon": 2.17732,
+  "text": "1137 verlobte sich Graf Ramon Berenguer IV. mit Petronila, der kleinen Erbin Aragóns. So entstand die Krone von Aragón mit Barcelona als wichtigem Zentrum. Die Urkunden dieser Reiche bewahrt das Archiv der Krone von Aragón am Rand der Plaça del Rei, eines der bedeutendsten Archive Europas."
+ },
+ {
+  "id": 10,
+  "era": "mittelalter",
+  "title": "Handelsmacht im Mittelmeer",
+  "place": "Llotja de Mar",
+  "area": "La Ribera",
+  "lat": 41.38303,
+  "lon": 2.18359,
+  "text": "Im 13. und 14. Jahrhundert wuchs Barcelona zur Handelsmacht mit Stützpunkten auf Sizilien, Sardinien und in Neapel. Die Llotja de Mar, die Börse, wurde ab 1380 gebaut und mehrfach erweitert. Ihr gotischer Saal erinnert an die Zeit, in der Kaufleute die Politik der Stadt bestimmten."
+ },
+ {
+  "id": 11,
+  "era": "mittelalter",
+  "title": "Baubeginn der Kathedrale (1298)",
+  "place": "Kathedrale von Barcelona",
+  "area": "Barri Gòtic",
+  "lat": 41.38395,
+  "lon": 2.17648,
+  "text": "Der Bau der gotischen Kathedrale begann 1298 über älteren Vorgängerkirchen. Die prunkvolle Hauptfassade wurde erst im 19. Jahrhundert nach mittelalterlichen Plänen vollendet. Gewidmet ist sie dem Heiligen Kreuz und der Märtyrerin Eulàlia. Im Kreuzgang leben dreizehn weiße Gänse, eine Erinnerung an das Alter der Heiligen."
+ },
+ {
+  "id": 12,
+  "era": "mittelalter",
+  "title": "Santa Maria del Mar",
+  "place": "Santa Maria del Mar",
+  "area": "La Ribera",
+  "lat": 41.3838,
+  "lon": 2.1818,
+  "text": "Die Basilika entstand zwischen 1329 und 1383, ungewöhnlich schnell für ein gotisches Gotteshaus. Finanziert wurde sie von Seeleuten und Händlern des Viertels La Ribera. Schlanke Pfeiler und ein hoher, heller Raum machen sie zum Musterbeispiel der katalanischen Gotik. Der Überlieferung nach schleppten Lastenträger die Steine vom Montjuïc herbei."
+ },
+ {
+  "id": 13,
+  "era": "mittelalter",
+  "title": "Die königlichen Werften",
+  "place": "Drassanes Reials, Schifffahrtsmuseum",
+  "area": "Port Vell",
+  "lat": 41.3754,
+  "lon": 2.1758,
+  "text": "Die königlichen Werften aus dem 13. und 14. Jahrhundert gehören zu den besterhaltenen mittelalterlichen Schiffbauanlagen Europas. Hier entstanden Galeeren der Flotte, die das Mittelmeerreich der Krone von Aragón sicherte. Heute zeigt das Schifffahrtsmuseum in den langen Hallen unter anderem den Nachbau einer königlichen Galeere."
+ },
+ {
+  "id": 14,
+  "era": "mittelalter",
+  "title": "Der Consell de Cent",
+  "place": "Casa de la Ciutat",
+  "area": "Barri Gòtic",
+  "lat": 41.38222,
+  "lon": 2.17762,
+  "text": "Der Consell de Cent, ein Rat von hundert Bürgern, regierte Barcelona vom 13. Jahrhundert bis 1714. Sein Sitz war das Rathaus an der Plaça Sant Jaume, dessen Saal de Cent im gotischen Stil entstand. Er zeigt, wie früh die Stadt eine bürgerliche Selbstverwaltung kannte."
+ },
+ {
+  "id": 15,
+  "era": "mittelalter",
+  "title": "Der Saló del Tinell",
+  "place": "Palau Reial Major",
+  "area": "Barri Gòtic",
+  "lat": 41.38412,
+  "lon": 2.17754,
+  "text": "Der Saló del Tinell im Königspalast entstand im 14. Jahrhundert und beeindruckt mit großen Bögen, die ohne Stützen auskommen. Hier empfingen die Könige Gesandte, der Überlieferung nach auch Kolumbus nach seiner Rückkehr aus Amerika. Der Saal ist ein Beispiel gotischer Profanarchitektur und Teil des Stadtgeschichtsmuseums."
+ },
+ {
+  "id": 16,
+  "era": "mittelalter",
+  "title": "Die Pest von 1348",
+  "place": "Hospital de la Santa Creu",
+  "area": "El Raval",
+  "lat": 41.38087,
+  "lon": 2.17006,
+  "text": "Die Pest von 1348 raffte einen großen Teil der Bevölkerung dahin und löste eine wirtschaftliche und soziale Krise aus. Das Hospital de la Santa Creu im Raval entstand 1401 aus der Zusammenlegung mehrerer kleiner Hospitäler und versorgte die Stadt jahrhundertelang. Heute befindet sich darin die Bibliothek Kataloniens."
+ },
+ {
+  "id": 17,
+  "era": "mittelalter",
+  "title": "Das Pogrom von 1391",
+  "place": "El Call, jüdisches Viertel",
+  "area": "Barri Gòtic",
+  "lat": 41.3829,
+  "lon": 2.1759,
+  "text": "Im Call lebte die jüdische Gemeinde Barcinos mit eigener Verwaltung, Gelehrten und Händlern. Beim Pogrom von 1391 wurde das Viertel verwüstet, viele Menschen starben oder wurden zur Taufe gezwungen. Enge Gassen und das jüdische Geschichtsmuseum erinnern heute an die Gemeinde und ihr gewaltsames Ende."
+ },
+ {
+  "id": 18,
+  "era": "neuzeit",
+  "title": "1469: Die Kronen von Aragón und Kastilien",
+  "place": "Palau de la Generalitat",
+  "area": "Barri Gòtic",
+  "lat": 41.38268,
+  "lon": 2.17728,
+  "text": "1469 heirateten Ferdinand von Aragón und Isabella von Kastilien. Ihre Ehe verband die beiden Kronen und rückte Kastilien ins Zentrum der Macht. Katalonien behielt zunächst eigene Institutionen, etwa die Generalitat, deren Palast an der Plaça Sant Jaume steht, verlor politisch aber an Gewicht."
+ },
+ {
+  "id": 19,
+  "era": "neuzeit",
+  "title": "Kolumbus in Barcelona (1493)",
+  "place": "Kolumbussäule",
+  "area": "Port Vell",
+  "lat": 41.37583,
+  "lon": 2.17782,
+  "text": "Nach seiner ersten Reise wurde Kolumbus 1493 der Überlieferung nach von den Katholischen Königen in Barcelona empfangen. Die 60 Meter hohe Kolumbussäule am Hafen von 1888 erinnert daran. Auf der Spitze weist Kolumbus aufs Meer, aber nicht nach Amerika, sondern in Richtung Mittelmeer."
+ },
+ {
+  "id": 20,
+  "era": "neuzeit",
+  "title": "Der Handel verlagert sich zum Atlantik",
+  "place": "Moll de la Fusta",
+  "area": "Port Vell",
+  "lat": 41.37935,
+  "lon": 2.18265,
+  "text": "Nach der Entdeckung Amerikas verlagerte sich der Welthandel zum Atlantik. Häfen wie Sevilla und Cádiz profitierten, Barcelona, ans Mittelmeer gebunden, fiel zurück. Am Moll de la Fusta, der Hafenpromenade, lag über Jahrhunderte der Hafenbetrieb; heute flaniert man dort zwischen Palmen und Skulpturen."
+ },
+ {
+  "id": 21,
+  "era": "neuzeit",
+  "title": "Der Schnitterkrieg (1640)",
+  "place": "Castell de Montjuïc",
+  "area": "Montjuïc",
+  "lat": 41.3639,
+  "lon": 2.1667,
+  "text": "1640 erhoben sich katalanische Bauern gegen Truppen und Steuern der Madrider Krone, der Aufstand wird Schnitterkrieg genannt. Auf dem Montjuïc wehrte Barcelona 1641 ein königliches Heer ab. Die Festung, die heute auf dem Hügel steht, entstand später, bleibt aber Symbol im Streit um Katalonien."
+ },
+ {
+  "id": 22,
+  "era": "neuzeit",
+  "title": "Der Spanische Erbfolgekrieg",
+  "place": "El Born Centre de Cultura i Memòria",
+  "area": "La Ribera",
+  "lat": 41.38526,
+  "lon": 2.18315,
+  "text": "Im Spanischen Erbfolgekrieg stellte sich Barcelona auf die Seite des habsburgischen Thronanwärters. Nach monatelanger Belagerung fiel die Stadt 1714 an die Bourbonen. Das Viertel La Ribera wurde stark zerstört; die Ruinen unter dem Mercat del Born zeigen heute, wie abrupt das Leben dort endete."
+ },
+ {
+  "id": 23,
+  "era": "neuzeit",
+  "title": "11. September 1714, Ursprung der Diada",
+  "place": "Fossar de les Moreres",
+  "area": "La Ribera",
+  "lat": 41.3841,
+  "lon": 2.1831,
+  "text": "Am 11. September 1714 fiel Barcelona nach langer Belagerung. Der Fossar de les Moreres neben Santa Maria del Mar erinnert an die Gefallenen und ist ein zentraler Ort der Diada, des katalanischen Nationalfeiertags. Jedes Jahr werden hier Blumen niedergelegt und Reden gehalten."
+ },
+ {
+  "id": 24,
+  "era": "neuzeit",
+  "title": "Die Dekrete der Nueva Planta",
+  "place": "Palau del Lloctinent",
+  "area": "Barri Gòtic",
+  "lat": 41.38438,
+  "lon": 2.17748,
+  "text": "Die Dekrete der Nueva Planta (1716) schafften katalanische Institutionen wie den Consell de Cent und die Generalitat ab und setzten kastilisches Recht durch. Der Palau del Lloctinent, einst Sitz des königlichen Statthalters, steht nahe der Plaça del Rei und erinnert an die Zeit zentralisierter Verwaltung."
+ },
+ {
+  "id": 25,
+  "era": "neuzeit",
+  "title": "Die Zitadelle der Bourbonen",
+  "place": "Parc de la Ciutadella",
+  "area": "La Ribera",
+  "lat": 41.3878,
+  "lon": 2.1864,
+  "text": "Nach 1714 ließen die Bourbonen im Viertel La Ribera die Zitadelle bauen und rissen dafür einen großen Teil des Viertels ab. Sie diente weniger dem Schutz als der Kontrolle der Stadt. Heute erinnern die Plaça d'Armes und das Arsenal im Park an die Anlage."
+ },
+ {
+  "id": 26,
+  "era": "neuzeit",
+  "title": "Barceloneta entsteht (ab 1753)",
+  "place": "Plaça de la Barceloneta",
+  "area": "Barceloneta",
+  "lat": 41.38,
+  "lon": 2.1885,
+  "text": "Ab 1753 entstand das Viertel nach dem Plan eines Militäringenieurs, unter anderem für Menschen, deren Häuser der Zitadelle weichen mussten. Das strenge Raster aus schmalen Häusern prägt das einstige Fischerviertel bis heute. Seit den Olympischen Spielen 1992 sind die Stadtstrände saniert und ein Treffpunkt der ganzen Stadt."
+ },
+ {
+  "id": 27,
+  "era": "j19",
+  "title": "Barcelona wird Industriestadt",
+  "place": "Parc de l'Espanya Industrial",
+  "area": "Sants",
+  "lat": 41.3788,
+  "lon": 2.1399,
+  "text": "Im 19. Jahrhundert wurde Barcelona dank der Textilfabriken zur Industriestadt Spaniens. In Sants stand die große Fabrik España Industrial. Auf dem Gelände liegt heute der gleichnamige Park mit Teich und Drachenskulptur; der Name und die Anlage erinnern an die Arbeit tausender Menschen."
+ },
+ {
+  "id": 28,
+  "era": "j19",
+  "title": "Dampfmaschinen und Arbeiterviertel",
+  "place": "Rambla del Poblenou",
+  "area": "Poblenou",
+  "lat": 41.399,
+  "lon": 2.202,
+  "text": "Dampfmaschinen trieben die Fabriken an, und rund um sie wuchsen Arbeiterviertel. Poblenou war so stark von Industrie geprägt, dass man es das katalanische Manchester nannte. Wohnen, Arbeit und Armut lagen dicht beieinander, was die sozialen Spannungen des Jahrhunderts erklärt. Viele Schornsteine der Fabriken sind bis heute im Viertel erhalten."
+ },
+ {
+  "id": 29,
+  "era": "j19",
+  "title": "Die Stadtmauern fallen (1854)",
+  "place": "Portal de l'Àngel",
+  "area": "Ciutat Vella",
+  "lat": 41.3862,
+  "lon": 2.1715,
+  "text": "1854 begann der Abriss der mittelalterlichen Stadtmauern, die Barcelona seit Jahrhunderten einengten. Die Stadt konnte sich endlich ins Umland ausdehnen. Das Portal de l'Àngel war eines der Stadttore; heute ist die Straße eine der belebtesten Einkaufsstraßen, wo früher Fuhrwerke durch das Tor rollten."
+ },
+ {
+  "id": 30,
+  "era": "j19",
+  "title": "Der Plan von Ildefons Cerdà (1859)",
+  "place": "Plaça de Catalunya",
+  "area": "Eixample",
+  "lat": 41.38697,
+  "lon": 2.1701,
+  "text": "1859 wurde der Plan von Ildefons Cerdà für die Stadterweiterung genehmigt. Die Plaça de Catalunya entstand als Scharnier zwischen Altstadt und Eixample. Der Ingenieur wollte gerechtes, gesundes Wohnen mit Licht und Luft für alle; in der Praxis wurde dichter und teurer gebaut als geplant."
+ },
+ {
+  "id": 31,
+  "era": "j19",
+  "title": "Das Raster des Eixample",
+  "place": "Carrer de Balmes, Ecke Carrer de Mallorca",
+  "area": "Eixample",
+  "lat": 41.3929,
+  "lon": 2.1582,
+  "text": "Das Raster des Eixample besteht aus gleichen Blöcken von etwa 113 Metern Seitenlänge mit abgeschrägten Ecken. So entstehen an jeder Kreuzung kleine Plätze und mehr Sicht für den Verkehr. Die Innenhöfe sollten grün sein, wurden aber bald bebaut. An jeder Ecke lässt sich Cerdàs Idee noch ablesen."
+ },
+ {
+  "id": 32,
+  "era": "j19",
+  "title": "Die Renaixença",
+  "place": "Universität, Hauptgebäude",
+  "area": "Eixample",
+  "lat": 41.38658,
+  "lon": 2.16508,
+  "text": "Die Renaixença des 19. Jahrhunderts belebte die katalanische Sprache, Literatur und Kultur neu. Das Hauptgebäude der Universität an der Plaça Universitat, 1863 bis 1873 im historistischen Stil gebaut, steht für das Bürgertum, das Bildung und eine eigene Identität förderte. Bis heute nutzt die Universität das historische Haus."
+ },
+ {
+  "id": 33,
+  "era": "j19",
+  "title": "Die Weltausstellung von 1888",
+  "place": "Arc de Triomf",
+  "area": "Sant Pere",
+  "lat": 41.3911,
+  "lon": 2.1806,
+  "text": "Für die Weltausstellung 1888 baute die Stadt am Passeig de Lluís Companys den Arc de Triomf als Eingangstor. Der Ziegelbau im Neomudéjar-Stil von Josep Vilaseca zeigt, wie sich Barcelona der Welt präsentierte. Die Ausstellung brachte Park, Hotels und Bauten und gab den Auftakt für den Modernisme."
+ },
+ {
+  "id": 34,
+  "era": "modernisme",
+  "title": "Der Modernisme als Stil",
+  "place": "Casa Lleó Morera",
+  "area": "Eixample",
+  "lat": 41.3914,
+  "lon": 2.16505,
+  "text": "Der Modernisme ist die katalanische Variante des Jugendstils, mit Kurven, Natur und Handwerk. Die Casa Lleó Morera von Domènech i Montaner am Passeig de Gràcia zeigt ihn beispielhaft: Skulpturen, Mosaike und Glas verwandeln ein Stadthaus in ein Schaustück. Sie gehört zur Illa de la Discòrdia."
+ },
+ {
+  "id": 35,
+  "era": "modernisme",
+  "title": "Gaudí prägt die Stadt",
+  "place": "Casa Milà, La Pedrera",
+  "area": "Eixample",
+  "lat": 41.39527,
+  "lon": 2.16196,
+  "text": "Antoni Gaudí (1852 bis 1926) prägt Barcelona wie kein anderer Architekt. Die Casa Milà, genannt La Pedrera, entstand 1906 bis 1912 und trägt sich ohne tragende Fassadenmauern; die Steinfront wellt sich wie eine Felswand. Auf dem Dach stehen Schornsteine als skulpturale Wächter."
+ },
+ {
+  "id": 36,
+  "era": "modernisme",
+  "title": "Die Sagrada Família wird begonnen (1882)",
+  "place": "Geburtsfassade, Sagrada Família",
+  "area": "Eixample",
+  "lat": 41.40365,
+  "lon": 2.176,
+  "text": "1882 begann der Bau der Sagrada Família, 1883 übernahm Gaudí die Leitung und widmete der Basilika sein Leben. An der Geburtsfassade, die er noch selbst gestaltete, erzählt der Stein von der Kindheit Jesu. Gaudí starb 1926 und liegt in der Krypta; der Bau wurde zum Jahrhundertprojekt."
+ },
+ {
+  "id": 37,
+  "era": "modernisme",
+  "title": "Gaudís organische Formensprache",
+  "place": "Casa Batlló",
+  "area": "Eixample",
+  "lat": 41.39165,
+  "lon": 2.16494,
+  "text": "Gaudí gestaltete 1904 bis 1906 ein bestehendes Haus am Passeig de Gràcia für die Familie Batlló um. Die Fassade mit Keramik, knochenartigen Balkonen und schuppigem Dach wird oft als Drachenlegende gedeutet. Zusammen mit Pedrera und Park Güell zeigt das Haus Gaudís organische Formensprache."
+ },
+ {
+  "id": 38,
+  "era": "modernisme",
+  "title": "Domènech i Montaner",
+  "place": "Palau de la Música Catalana",
+  "area": "Sant Pere",
+  "lat": 41.3875,
+  "lon": 2.1753,
+  "text": "Lluís Domènech i Montaner schuf den Konzertsaal zwischen 1905 und 1908 für den Chor Orfeó Català. Glas, Keramik und Skulpturen füllen die Fassade, der Saal wird von einem Oberlicht aus Buntglas gekrönt. Das Haus gilt als Höhepunkt des Modernisme und ist UNESCO-Welterbe."
+ },
+ {
+  "id": 39,
+  "era": "modernisme",
+  "title": "Puig i Cadafalch",
+  "place": "Casa de les Punxes",
+  "area": "Eixample",
+  "lat": 41.3956,
+  "lon": 2.167,
+  "text": "Josep Puig i Cadafalch, der dritte große Architekt des Modernisme, bevorzugte Ziegel und Elemente der nordischen Gotik. Die Casa de les Punxes an der Diagonal von 1905 wirkt mit ihren Spitzdächern wie eine Burg. Sie entstand als Wohnblock für drei Schwestern und zählt zu den romantischsten Bauten der Stadt."
+ },
+ {
+  "id": 40,
+  "era": "modernisme",
+  "title": "Mäzene wie Eusebi Güell",
+  "place": "Park Güell",
+  "area": "Gràcia",
+  "lat": 41.41451,
+  "lon": 2.1527,
+  "text": "Der Modernisme wurde von Industriellen finanziert. Eusebi Güell, Gaudís wichtigster Förderer, plante im Park Güell eine Gartenstadt für wohlhabende Käufer, doch das Projekt scheiterte; nur wenige Häuser wurden gebaut. Seit den 1920er-Jahren ist das Gelände ein öffentlicher Park und gehört zum UNESCO-Welterbe."
+ },
+ {
+  "id": 41,
+  "era": "j20",
+  "title": "Die Tragische Woche (1909)",
+  "place": "Castell de Montjuïc",
+  "area": "Montjuïc",
+  "lat": 41.364,
+  "lon": 2.1669,
+  "text": "Im Juli 1909 löste die Einberufung von Reservisten für den Krieg in Marokko in Barcelona Streiks und Aufstände aus; Kirchen und Klöster wurden angezündet. Die Regierung schlug die Tragische Woche hart nieder. Der Pädagoge Francesc Ferrer i Guàrdia wurde danach in der Festung auf dem Montjuïc hingerichtet."
+ },
+ {
+  "id": 42,
+  "era": "j20",
+  "title": "Anarchismus und Arbeiterbewegung",
+  "place": "El Raval",
+  "area": "El Raval",
+  "lat": 41.3815,
+  "lon": 2.168,
+  "text": "Im frühen 20. Jahrhundert war Barcelona eine Hochburg des Anarchismus und der Gewerkschaft CNT. In Vierteln wie dem Raval verbanden sich Elend, Fabrikarbeit und politische Organisation. Daraus entstanden Streiks und Gewalt, aber auch Schulen, Bibliotheken und Kulturzentren der Arbeiterbewegung. Diese Geschichte ist im Straßenbild des Viertels bis heute spürbar."
+ },
+ {
+  "id": 43,
+  "era": "j20",
+  "title": "Die Weltausstellung von 1929",
+  "place": "Palau Nacional, MNAC",
+  "area": "Montjuïc",
+  "lat": 41.3685,
+  "lon": 2.1535,
+  "text": "Das Gebäude entstand für die Weltausstellung 1929 auf dem Montjuïc und beherbergt heute das Nationalmuseum für katalanische Kunst. Die Sammlung reicht von romanischen Wandmalereien aus Pyrenäenkirchen bis zur Moderne. Vor dem Palast spielen abends die Wasser- und Lichtspiele der Font Màgica."
+ },
+ {
+  "id": 44,
+  "era": "j20",
+  "title": "Zweite Republik und Autonomiestatut",
+  "place": "Palau de la Generalitat",
+  "area": "Barri Gòtic",
+  "lat": 41.3825,
+  "lon": 2.17722,
+  "text": "Am 14. April 1931 rief Francesc Macià vom Palau de la Generalitat die Katalanische Republik aus, die kurz darauf in die Spanische Republik eingebunden wurde. 1932 trat das Autonomiestatut in Kraft. Das Gebäude am Sant-Jaume-Platz ist bis heute Sitz der katalanischen Regierung."
+ },
+ {
+  "id": 45,
+  "era": "j20",
+  "title": "Bürgerkrieg und George Orwell",
+  "place": "Plaça George Orwell",
+  "area": "Barri Gòtic",
+  "lat": 41.3799,
+  "lon": 2.1767,
+  "text": "Im Bürgerkrieg (1936 bis 1939) stand Barcelona lange auf Seiten der Republik, bis es im Januar 1939 fiel. George Orwell kämpfte in einer Milizeinheit und beschrieb die Stadt in „Hommage an Katalonien“. Die nach ihm benannte Plaça im Gotischen Viertel erinnert an diese Zeit."
+ },
+ {
+  "id": 46,
+  "era": "j20",
+  "title": "Franco und das Verbot des Katalanischen",
+  "place": "Fossar de la Pedrera, Friedhof Montjuïc",
+  "area": "Montjuïc",
+  "lat": 41.3579,
+  "lon": 2.1562,
+  "text": "Unter Franco war Katalanisch im öffentlichen Leben verboten, und viele Vertreter der Republik wurden verfolgt. Auf dem Friedhof von Montjuïc erinnert der Fossar de la Pedrera an Tausende Opfer der Repression. 1940 wurde auch der katalanische Präsident Lluís Companys auf dem Montjuïc erschossen."
+ },
+ {
+  "id": 47,
+  "era": "j20",
+  "title": "Picasso, Miró, Tàpies und Dalí",
+  "place": "Museu Picasso",
+  "area": "La Ribera",
+  "lat": 41.3852,
+  "lon": 2.1808,
+  "text": "Barcelona war Heimat und Bühne großer Künstler: Pablo Picasso verbrachte hier prägende Jugendjahre, Joan Miró wurde hier geboren, Antoni Tàpies prägte die Nachkriegskunst, und Salvador Dalí gehört zur katalanischen Moderne. Das Museu Picasso zeigt in mittelalterlichen Palästen der Carrer Montcada seine frühen Werke."
+ },
+ {
+  "id": 48,
+  "era": "j20",
+  "title": "Autonomie nach Francos Tod",
+  "place": "Parlament von Katalonien",
+  "area": "La Ribera",
+  "lat": 41.3888,
+  "lon": 2.1877,
+  "text": "Nach Francos Tod 1975 kehrte die Demokratie zurück. 1979 erhielt Katalonien ein neues Autonomiestatut, 1980 trat das Parlament erstmals zusammen. Es tagt im ehemaligen Arsenal im Parc de la Ciutadella, einem Bau aus der Zeit der Festung, die einst die Stadt kontrollieren sollte."
+ },
+ {
+  "id": 49,
+  "era": "j20",
+  "title": "Olympische Spiele 1992",
+  "place": "Estadi Olímpic Lluís Companys",
+  "area": "Montjuïc",
+  "lat": 41.3647,
+  "lon": 2.1556,
+  "text": "Das Stadion von 1929 wurde für Olympia 1992 umgebaut. Mit dem Palau Sant Jordi von Arata Isozaki und dem Telekommunikationsturm Calatravas entstand ein Sportbezirk, der die Stadt neu ausrichtete. Die Spiele gelten als Wendepunkt: Barcelona öffnete sich zum Meer und erneuerte ganze Stadtteile."
+ },
+ {
+  "id": 50,
+  "era": "gegenwart",
+  "title": "Neue Bauten seit 1992",
+  "place": "Museu del Disseny",
+  "area": "Sant Martí",
+  "lat": 41.4034,
+  "lon": 2.1883,
+  "text": "Seit 1992 prägen neue Bauten das Stadtbild: Torre Glòries, das Forum-Gelände, das Technologieviertel 22@ und große Museen. Das Museu del Disseny an der Plaça de les Glòries, seit 2014 geöffnet, bündelt mehrere Sammlungen in einem markanten Neubau. Es zeigt, wie Barcelona Architektur gezielt zur Stadtentwicklung einsetzt."
+ },
+ {
+  "id": 51,
+  "era": "gegenwart",
+  "title": "Sagrada Família erreicht 172,5 Meter",
+  "place": "Jesusturm, Sagrada Família",
+  "area": "Eixample",
+  "lat": 41.40385,
+  "lon": 2.17435,
+  "text": "Am 20. Februar 2026 wurde der letzte Arm des Kreuzes auf dem Jesusturm montiert. Der Turm erreicht damit 172,5 Meter und bildet den höchsten Punkt der Basilika. Das Kreuz aus Stahl, Glas und Keramik ist 17 Meter hoch und von weitem über der Stadt sichtbar."
+ },
+ {
+  "id": 52,
+  "era": "gegenwart",
+  "title": "Die höchste Kirche der Welt",
+  "place": "Sagrada Família",
+  "area": "Eixample",
+  "lat": 41.40369,
+  "lon": 2.17435,
+  "text": "Mit 172,5 Metern gilt die Sagrada Família als höchste Kirche der Welt, diesen Titel trägt sie seit Oktober 2025. Damit löst sie das Ulmer Münster ab. Das Bauwerk verbindet Gaudís Geometrie mit moderner Technik, etwa vorgefertigten Steinmodulen, die mit Spezialklebstoff montiert werden."
+ },
+ {
+  "id": 53,
+  "era": "gegenwart",
+  "title": "Knapp unter dem Montjuïc",
+  "place": "Mirador del Alcalde, Montjuïc",
+  "area": "Montjuïc",
+  "lat": 41.3695,
+  "lon": 2.162,
+  "text": "Die Sagrada Família bleibt knapp unter der Höhe des Montjuïc, der 177,72 Meter misst. Der Überlieferung nach wollte Gaudí, dass ein Menschenwerk die Schöpfung nicht übertrifft. Vom Montjuïc blickt man über Hafen, Stadt und die Türme der Basilika. Der Hügel diente seit Jahrhunderten als Steinbruch und Festungsberg."
+ },
+ {
+  "id": 54,
+  "era": "gegenwart",
+  "title": "Papst Leo XIV. segnet den Zentralturm",
+  "place": "Plaça de Gaudí",
+  "area": "Eixample",
+  "lat": 41.4044,
+  "lon": 2.1757,
+  "text": "Am 10. Juni 2026, dem 100. Todestag Gaudís, segnete Papst Leo XIV. den Zentralturm Jesu Christi und feierte eine Messe an der Sagrada Família. Das Gaudí-Jahr 2026 bringt zahlreiche Konzerte, Ausstellungen und Veranstaltungen in die ganze Stadt. Die Feier unterstrich, dass die Sagrada Família ein lebendiger Ort des Glaubens und kein reines Denkmal ist."
+ },
+ {
+  "id": 55,
+  "era": "gegenwart",
+  "title": "Arbeiten im Innenraum bis etwa 2028",
+  "place": "Hauptschiff, Sagrada Família",
+  "area": "Eixample",
+  "lat": 41.40355,
+  "lon": 2.17435,
+  "text": "Auch nach dem Turm ist die Basilika nicht fertig: Die Arbeiten im Innenraum sollen bis etwa 2028 weiterlaufen, und das vollständige Ende liegt noch Jahre entfernt. Papst Benedikt XVI. weihte die Kirche 2010. Wer heute hineingeht, sieht Baustelle, Stein und Gaudís Säulenwald im Wachsen."
+ },
+ {
+  "id": 56,
+  "era": "gegenwart",
+  "title": "Ende der Ferienwohnungen bis 2028",
+  "place": "Rathaus, Plaça Sant Jaume",
+  "area": "Barri Gòtic",
+  "lat": 41.38218,
+  "lon": 2.1777,
+  "text": "Bürgermeister Jaume Collboni will, dass es ab 2029 keine Ferienwohnungen mehr gibt: Die 10.101 Lizenzen sollen im November 2028 auslaufen und nicht erneuert werden. Rund 10.000 Wohnungen kämen so auf den Mietmarkt. Die Regelung ist politisch und juristisch umstritten, Verbände der Anbieter wehren sich."
+ },
+ {
+  "id": 57,
+  "era": "gegenwart",
+  "title": "Mieten steigen um 68 Prozent",
+  "place": "Plaça Reial",
+  "area": "Ciutat Vella",
+  "lat": 41.3801,
+  "lon": 2.1753,
+  "text": "Die Mieten in Barcelona sind in zehn Jahren nach Angaben des Bürgermeisters um 68 Prozent gestiegen. Junge Menschen und Normalverdiener ziehen weg, weil Wohnen kaum noch bezahlbar ist. Im Zentrum, etwa rund um die Plaça Reial, treffen Ferienwohnungen, Touristenläden und langjährige Bewohner aufeinander."
+ },
+ {
+  "id": 58,
+  "era": "gegenwart",
+  "title": "Proteste gegen den Massentourismus",
+  "place": "Plaça de Catalunya",
+  "area": "Eixample",
+  "lat": 41.3871,
+  "lon": 2.1703,
+  "text": "Seit 2024 demonstrieren Anwohner immer wieder gegen den Massentourismus, teils mit Wasserpistolen gegen Besucher. Das Motto lautet sinngemäß: Setzt dem Tourismus Grenzen. Gefordert werden bezahlbarer Wohnraum, weniger Ferienwohnungen und Besucherlenkung. Zentrale Plätze wie die Plaça de Catalunya dienen oft als Treffpunkt."
+ },
+ {
+  "id": 59,
+  "era": "gegenwart",
+  "title": "Kreuzfahrtschiffe im Hafen",
+  "place": "World Trade Center, Moll de Barcelona",
+  "area": "Port Vell",
+  "lat": 41.3693,
+  "lon": 2.1815,
+  "text": "Kreuzfahrtschiffe bringen an einem Tag Tausende Besucher in kurzer Zeit in die Stadt, vor allem in die Altstadt. Die Terminals liegen im Hafen, unter anderem am Moll de Barcelona. Die Stadt verhandelt mit dem Hafen über weniger Terminals und Schiffe, um Überlastung und Luftbelastung zu verringern."
+ },
+ {
+  "id": 60,
+  "era": "gegenwart",
+  "title": "Die Plaça de les Glòries wird Park",
+  "place": "Parc de les Glòries",
+  "area": "Sant Martí",
+  "lat": 41.4042,
+  "lon": 2.1885,
+  "text": "Die Plaça de les Glòries war lange ein Verkehrsknoten mit Hochstraße. Heute läuft der Autoverkehr in Tunneln, oben entstand ein Park, den Fußgänger und die Tram nutzen. Der Umbau knüpft an Cerdàs ursprüngliche Idee an, hier einen zentralen Platz der Stadt zu schaffen."
+ },
+ {
+  "id": 61,
+  "era": "gegenwart",
+  "title": "Die Tram auf der Diagonal (seit 2024)",
+  "place": "Tramhaltestelle Verdaguer",
+  "area": "Eixample",
+  "lat": 41.398,
+  "lon": 2.1737,
+  "text": "Seit November 2024 fährt die Tram auf der Diagonal zwischen Glòries und Verdaguer, mit drei neuen Haltestellen. Ziel der Stadt ist es, die bisher getrennten Tramnetze zu verbinden und die Diagonal vom Autoverkehr zu entlasten. Die Straße wird so zur Achse für Fußgänger und Nahverkehr."
+ },
+ {
+  "id": 62,
+  "era": "gegenwart",
+  "title": "Superblocks, die Superilles",
+  "place": "Superilla Sant Antoni",
+  "area": "Sant Antoni",
+  "lat": 41.3786,
+  "lon": 2.1619,
+  "text": "Superilles, die Superblocks, geben Straßen und Plätze den Fußgängern zurück. Mehrere Häuserblöcke werden zusammengefasst, der Durchgangsverkehr bleibt draußen. Rund um den Mercat de Sant Antoni entstand ein Beispiel; auch Pi i Margall soll zur grünen Achse zwischen Ciutadella-Park und Collserola werden."
+ },
+ {
+  "id": 63,
+  "era": "gegenwart",
+  "title": "Torre Glòries",
+  "place": "Torre Glòries",
+  "area": "Sant Martí",
+  "lat": 41.4037,
+  "lon": 2.1894,
+  "text": "Jean Nouvels Hochhaus von 2005, früher Torre Agbar, ist 144 Meter hoch. Seine Fassade aus Glaslamellen leuchtet nachts in wechselnden Farben. Es prägt die Skyline im Osten der Stadt und steht für den Anspruch, Barcelona auch mit zeitgenössischer Architektur ein Gesicht zu geben."
+ },
+ {
+  "id": 64,
+  "era": "gegenwart",
+  "title": "WM, Olympia und America's Cup",
+  "place": "Camp Nou",
+  "area": "Les Corts",
+  "lat": 41.3809,
+  "lon": 2.1228,
+  "text": "Barcelona hat als bisher einzige Stadt die Fußball-WM (1982), die Olympischen Spiele (1992) und den America's Cup (2024) ausgerichtet. Das Camp Nou, Heimat des FC Barcelona, war 1982 Schauplatz des WM-Eröffnungsspiels. Sport ist damit auch ein Motor der Stadtentwicklung. Auch Kataloniens Fußballgeschichte ist eng mit der Stadtgeschichte verwoben."
+ },
+ {
+  "id": 65,
+  "era": "gegenwart",
+  "title": "Der America's Cup 2024 im Port Vell",
+  "place": "Port Vell",
+  "area": "Port Vell",
+  "lat": 41.3745,
+  "lon": 2.1835,
+  "text": "Der alte Hafen wurde für den America's Cup 2024 modernisiert, überwiegend durch den Umbau bestehender Anlagen statt durch Neubauten. Weitere Kais sollen der Öffentlichkeit geöffnet werden. Das soll den Hafen stärker mit der Stadt verbinden und die maritime Wirtschaft stärken. Die Wettfahrten ab August 2024 waren von der Küste aus zu sehen."
+ },
+ {
+  "id": 66,
+  "era": "gegenwart",
+  "title": "Der Olympiahafen",
+  "place": "Port Olímpic",
+  "area": "Vila Olímpica",
+  "lat": 41.387,
+  "lon": 2.1967,
+  "text": "Für 1992 verwandelte die Stadt eine Industriebrache am Meer in Olympisches Dorf, Hafen und Strand. Die Hochhäuser Hotel Arts und Torre Mapfre markieren die Küste, Frank Gehrys Fischskulptur den Eingang zum Hafen. Künftig soll der Olympiahafen stärker zum Flanieren und für die maritime Wirtschaft genutzt werden."
+ },
+ {
+  "id": 67,
+  "era": "gegenwart",
+  "title": "Fòrum 2004",
+  "place": "Fòrum, Diagonal Mar",
+  "area": "Sant Martí",
+  "lat": 41.4115,
+  "lon": 2.2227,
+  "text": "Für das Kulturforum 2004 erschloss die Stadt die Küste am Besòs mit Kongresszentrum, Solarpaneelen und einer großen Plattform am Meer. Das Projekt sollte den Nordosten aufwerten und Barcelona entlang der Küste weiterbauen. Es wird bis heute unterschiedlich bewertet und ist Teil des Stadtumbaus seit 1992."
+ },
+ {
+  "id": 68,
+  "era": "gegenwart",
+  "title": "El Born als Erinnerungsort",
+  "place": "El Born Centre de Cultura i Memòria",
+  "area": "La Ribera",
+  "lat": 41.3852,
+  "lon": 2.183,
+  "text": "Unter der Eisenhalle eines Markts von 1876 wurden Reste des 1714 zerstörten Viertels entdeckt. Straßenzüge, Häuser und Öfen liegen offen unter dem Dach. Seit 2013 erzählt der Ort vom Fall Barcelonas im Spanischen Erbfolgekrieg und gilt als wichtiger Erinnerungsort der katalanischen Identität."
+ },
+ {
+  "id": 69,
+  "era": "gegenwart",
+  "title": "Casa Vicens wird Museum (2017)",
+  "place": "Casa Vicens",
+  "area": "Gràcia",
+  "lat": 41.40353,
+  "lon": 2.15263,
+  "text": "Gaudís erstes großes Wohnhaus entstand ab 1883 für den Fabrikanten Manuel Vicens im damals noch eigenständigen Gràcia. Maurisch inspirierte Formen, farbige Fliesen mit gelben Blumenmotiven und ein Garten prägen den Bau. Seit 2017 ist das Haus als Museum zugänglich und zeigt, wie Gaudí seinen Stil fand."
+ },
+ {
+  "id": 70,
+  "era": "gegenwart",
+  "title": "UNESCO-Welterbe der Modernisten",
+  "place": "Hospital de Sant Pau",
+  "area": "Eixample",
+  "lat": 41.41369,
+  "lon": 2.1743,
+  "text": "Domènech i Montaner entwarf die Krankenhausstadt aus Pavillons mit Gärten, unterirdischen Gängen und Keramikdächern, gebaut ab 1902. Patienten wurden bis 2009 behandelt. Seit 1997 ist Sant Pau zusammen mit dem Palau de la Música UNESCO-Welterbe; heute ist die Anlage ein Kulturzentrum und lädt zu einem Rundgang ein."
+ }
+]
