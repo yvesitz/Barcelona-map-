@@ -69,3 +69,4 @@ button{cursor:pointer}
 .bcn-cluster div{width:38px;height:38px;margin:1px;border-radius:50%;background:#1f2a33;color:#fff;border:3px solid rgba(255,255,255,.9);display:grid;place-items:center;font:700 13px system-ui,sans-serif;box-shadow:0 1px 6px rgba(0,0,0,.5)}
 .leaflet-container{font:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.card audio{display:block;width:100%;height:36px;margin:0 0 10px}

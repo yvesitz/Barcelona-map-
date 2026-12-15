@@ -70,6 +70,7 @@
     $('armBtn').onclick = toggleArm;
     $('clrBtn').onclick = clearMy;
     $('cardx').onclick = () => select(null);
+    $('cAudio').addEventListener('error', () => { $('cAudio').hidden = true; });
     $('cPrev').onclick = () => step(-1);
     $('cNext').onclick = () => step(1);
     $('cCopy').onclick = copyCoord;
@@ -172,6 +173,13 @@
   }
 
   /* ---------- Auswahl & Karte ---------- */
+  function setAudio(id) {
+    const a = $('cAudio');
+    a.pause();
+    a.hidden = false;
+    a.src = 'audio/ort-' + id + '.mp3';
+  }
+
   function select(id, fly) {
     if (sel != null && markers.has(sel)) {
       const old = markers.get(sel);
@@ -182,6 +190,7 @@
     document.querySelectorAll('#list button').forEach(b => b.setAttribute('aria-current', String(+b.dataset.id === id)));
     const card = $('card');
     if (id == null) {
+      $('cAudio').pause();
       card.hidden = true;
       if (location.hash) history.replaceState(null, '', location.pathname + location.search);
       return;
@@ -197,6 +206,7 @@
     nm.style.background = ERA[p.era].c;
     $('cMeta').textContent = ERA[p.era].name + ' · ' + p.place + ', ' + p.area + (my ? ' · ' + dist(p) : '');
     $('cText').textContent = p.text;
+    setAudio(p.id);
     const co = p.lat.toFixed(5) + ', ' + p.lon.toFixed(5);
     $('cCoord').textContent = co;
     $('cCopy').textContent = 'Kopieren';

@@ -9,6 +9,7 @@ Die App ist reines HTML, CSS und JavaScript, es gibt keinen Build-Schritt.
 - Karte als zentrales Element, Orte als nummerierte Markierungen in Epochenfarben
 - Orte am selben Platz werden gruppiert und beim Hineinzoomen aufgefächert
 - Detailkarte mit Beschreibung (ca. 50 Wörter), Koordinaten (kopierbar), Link zu OpenStreetMap und Routenlink
+- **Audio:** Jede Beschreibung gibt es als gesprochene Version (`audio/ort-1.mp3` bis `ort-70.mp3`, deutsche Stimme „Wolfgang“, erzeugt mit ElevenLabs, Modell eleven_v4). Der Player erscheint in der Detailkarte; fehlt eine Datei, wird er ausgeblendet
 - Filter nach Epoche, Textsuche, Vor-/Zurück-Blättern
 - **Standort:** Knopf „Standort ermitteln“ (Browser-Geolocation, nur über HTTPS oder `localhost`) oder Punkt per Tipp auf die Karte setzen; die Liste sortiert sich dann nach Entfernung
 - Direktlinks auf einzelne Orte, z. B. `…/index.html#ort-36`
@@ -64,6 +65,8 @@ Alle Orte stehen in `data/places.json`:
 - **OpenStreetMap-Kacheln:** Die Seite nutzt den öffentlichen Kachelserver `tile.openstreetmap.org`. Dessen [Nutzungsbedingungen](https://operations.osmfoundation.org/policies/tiles/) erlauben moderate Nutzung, nicht aber starken Datenverkehr. Bei vielen Besuchern bitte einen eigenen oder kommerziellen Kachelanbieter eintragen (`L.tileLayer(...)` in `js/app.js`). Die Namensnennung „© OpenStreetMap-Mitwirkende“ muss sichtbar bleiben.
 - **Aktualität:** Aussagen zur Gegenwart (Sagrada Família 2026, Ferienwohnungen bis 2028, Tram, Superblocks) geben den Stand von Dezember 2026 wieder und können sich ändern.
 - **Datenschutz:** Der Standort wird nur im Browser verarbeitet und nirgends gespeichert oder gesendet. Beim Laden der Karte werden Kacheln von OpenStreetMap abgerufen.
+
+- **Audio:** Die Dateien sind synthetische Sprache und geben die Texte in `places.json` wieder. Wird ein Text geändert, muss die passende `ort-N.mp3` neu erzeugt werden. Alle Dateien zusammen sind etwa 22 MB groß.
 
 ## Quellen für Gegenwartsangaben
 
